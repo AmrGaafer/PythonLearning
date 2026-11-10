@@ -44,8 +44,8 @@
 # floatNr.is_integer()      returns True if the float is a whole and has no fraction
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 print('\n# ********************************************* #')
 print('NUMBERS:\n')

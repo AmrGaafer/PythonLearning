@@ -59,8 +59,8 @@ print(myAwesomeSet2)
 #   returns the symetric differnce setA and setB (XOR), setA updates
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 print('\n# ********************************************* #')
 print('SETS METHODS:\n')

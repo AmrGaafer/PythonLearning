@@ -11,8 +11,8 @@
 #   NOTE: Mutability: whether an object can change its values after it has been created
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 print('\n# ********************************************* #')
 print('DICTIONARY:\n')

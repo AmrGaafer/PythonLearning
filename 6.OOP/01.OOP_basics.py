@@ -77,8 +77,8 @@
 #               ...
 # --------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 print('\n# ********************************************* #')
 print('OOP Basics:\n')

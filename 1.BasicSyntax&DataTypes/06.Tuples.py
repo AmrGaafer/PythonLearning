@@ -12,8 +12,8 @@
 #         the operator * repeat is valid for strings, lists and tuples
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 print('\n# *********************************S************ #')
 print('TUPLES:\n')

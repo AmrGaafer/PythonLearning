@@ -25,12 +25,12 @@ Multiple-line
 Comment
 """
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 print("Hello World")
 
-os.system('python --version')   # Python executable of Python installation
-os.system('py --version')       # Python launcher, utility that comes with Python installation
+subprocess.run('python --version', shell=True)   # Python executable of Python installation
+subprocess.run('py --version', shell=True)       # Python launcher, utility that comes with Python installation
 
 # print("Comment me out!")    # This is an inline comment

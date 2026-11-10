@@ -4,8 +4,8 @@
 # Date          21.12.2022
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 print("Task#1: set creation:")
 my_list = [1, 2, 3, 3, 4, 5, 1]

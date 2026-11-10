@@ -4,8 +4,8 @@
 # Date          21.12.2022
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 print("Task#1: list indexing and slicing:")
 friends = ["Osama", "Ahmed", "Sayed", "Ali", "Mahmoud"]

@@ -19,8 +19,8 @@
 #           returns True if x is found in y
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 print('\n# ********************************************* #')
 print('BOOLEAN:\n')

@@ -4,8 +4,8 @@
 # Date          16.08.2022
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 print("Task#1: User string input:")
 name = input("What is your name? ").strip().capitalize()

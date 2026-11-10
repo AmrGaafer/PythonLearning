@@ -2,8 +2,8 @@
 # Project: E-Mail Slice
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 name = input("What is your name? ").strip().capitalize()
 email = input("What is your email? ").strip().lower()

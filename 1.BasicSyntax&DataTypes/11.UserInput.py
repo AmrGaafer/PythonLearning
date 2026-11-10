@@ -5,8 +5,8 @@
 # NOTE: Python supports methods chain
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 firstName =     input("what is your first name? ")
 secondName =    input("what is your second name? ")

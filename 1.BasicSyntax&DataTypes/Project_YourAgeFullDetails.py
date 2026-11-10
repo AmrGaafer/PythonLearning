@@ -2,8 +2,8 @@
 # Project: Your Age Full Details
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 # Input age
 age = int(input("What is your age? ").strip())

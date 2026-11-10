@@ -4,8 +4,8 @@
 # Date          15.08.2022
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 print("Task#1: apply bool():")
 print(1.0 == 15)

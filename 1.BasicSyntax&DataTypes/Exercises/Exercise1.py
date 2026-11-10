@@ -4,8 +4,8 @@
 # Date          07.08.2022
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 myName = "Amr"
 myAge = "34"

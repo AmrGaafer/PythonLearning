@@ -10,8 +10,8 @@
 #         List1 = List2 means that every mutation of one of the is reflected on the other list
 # -------------------------------------------------------------------------------------------------------------
 
-import os
-os.system('cls')        # cls command
+import subprocess 
+subprocess.run('cls', shell=True)
 
 print('\n# ********************************************* #')
 print('LISTS:\n')
