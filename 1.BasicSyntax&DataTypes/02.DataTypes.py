@@ -9,7 +9,7 @@
 # -----------------------------------------------------------------------------
 
 import subprocess
-subprocess.call('cls', shell=True)        # clear command for Windows systems
+subprocess.run('cls', shell=True)
 
 # String (str):
 print(type("Hi!"))
